@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Ahmed Amin Bejaoui — Software Engineering</title>
+  <desc id="desc">A dark navy portfolio banner with teal and violet accents for full-stack software engineering and applied AI.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B1220"/>
+      <stop offset="100%" stop-color="#151D32"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="70%" cy="20%" r="70%">
+      <stop offset="0%" stop-color="#5B8CFF" stop-opacity=".28"/>
+      <stop offset="100%" stop-color="#5B8CFF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#B8C7E0" stroke-opacity=".055" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#66E3D1"/>
+      <stop offset="100%" stop-color="#8F9EFF"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" rx="28" fill="url(#background)"/>
+  <rect width="1200" height="320" rx="28" fill="url(#glow)"/>
+  <rect width="1200" height="320" rx="28" fill="url(#grid)"/>
+  <path d="M45 52V268" stroke="url(#accent)" stroke-width="5" stroke-linecap="round"/>
+  <text x="82" y="127" fill="#F4F7FC" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="43" font-weight="700" letter-spacing="1.5">AHMED AMIN BEJAOUI</text>
+  <text x="84" y="169" fill="#AAB8D0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" letter-spacing="3">SOFTWARE ENGINEERING  ·  TUNISIA</text>
+  <text x="84" y="224" fill="#D9E3F2" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="20">Full-stack products, applied AI and data workflows.</text>
+  <rect x="822" y="60" width="322" height="200" rx="20" fill="#10192B" fill-opacity=".82" stroke="#34425B" stroke-width="1.5"/>
+  <path d="M858 111V207" stroke="#3C4A63" stroke-width="2"/>
+  <circle cx="858" cy="111" r="7" fill="#66E3D1"/>
+  <circle cx="858" cy="159" r="7" fill="#8F9EFF"/>
+  <circle cx="858" cy="207" r="7" fill="#F2B880"/>
+  <text x="883" y="117" fill="#EDF3FC" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="1.4">WEB ENGINEERING</text>
+  <text x="883" y="165" fill="#EDF3FC" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="1.4">APPLIED AI &amp; DATA</text>
+  <text x="883" y="213" fill="#EDF3FC" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="1.4">BACKEND SYSTEMS</text>
+</svg>
