@@ -1,50 +1,69 @@
-<h1 align="center">Ahmed Amin Bejaoui</h1>
-<p align="center"><strong>Software Engineering · Full-Stack Development · AI & Applied Machine Learning</strong></p>
-<p align="center">Building practical, maintainable applications with an interest in developer tooling, security and data-driven products.</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/AhmedAmineBejaoui/AhmedAmineBejaoui/main/assets/profile-banner.svg" alt="Ahmed Amin Bejaoui — software engineering, full-stack development, applied AI and data" width="100%">
+</p>
+
+<h3 align="center">Software Engineering · Full-Stack Development · Applied AI &amp; Data</h3>
 
 <p align="center">
-  <a href="https://github.com/AhmedAmineBejaoui?tab=repositories">Explore repositories</a> ·
-  <a href="mailto:bejaouiahmed053@gmail.com">Contact</a>
+  I build practical web applications and data workflows, from APIs and database integrations to interactive interfaces and machine-learning experiments.
+</p>
+
+<p align="center">
+  <a href="https://3-d-portfolio-wta6.vercel.app/">Portfolio</a> ·
+  <a href="mailto:bejaouiahmed053@gmail.com">Email</a> ·
+  <a href="https://github.com/AhmedAmineBejaoui?tab=repositories">All repositories</a>
 </p>
 
 ---
 
-### What I work on
+### Featured work
 
-- **Full-stack engineering:** React, Next.js, Angular, Node.js, Express, FastAPI, TypeScript and Python.
-- **Backend & data:** REST APIs, authentication, PostgreSQL, MongoDB, Redis and database integrations.
-- **AI & data science:** LLM-assisted developer workflows, retrieval-augmented generation, Python analytics and predictive modelling.
-- **Engineering practices:** Docker, CI/CD concepts, testing, architecture, code quality and security-aware development.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/AhmedAmineBejaoui/3D_Portfolio">3D Portfolio</a></h3>
+      <p>Interactive, multilingual portfolio with a custom 3D workflow illustration.</p>
+      <p><sub>React · Three.js · React Three Fiber · Vite</sub></p>
+      <p><a href="https://3-d-portfolio-wta6.vercel.app/">View live portfolio ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/AhmedAmineBejaoui/Comyco">Comyco · Federated Learning</a></h3>
+      <p>Research simulation comparing federated and centralized training across network scenarios.</p>
+      <p><sub>Python · PyTorch · scikit-learn</sub></p>
+      <p><a href="https://github.com/AhmedAmineBejaoui/Comyco">Read the project overview ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/AhmedAmineBejaoui/synent-task9-telcochurn-ahmed">Telco Churn Prediction</a></h3>
+      <p>End-to-end classification workflow with preprocessing, evaluation metrics and an interactive demo.</p>
+      <p><sub>Python · scikit-learn · Streamlit</sub></p>
+      <p><a href="https://synent-task9-telcochurn-ahmed.streamlit.app/">Open the demo ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/AhmedAmineBejaoui/SMSPlus">SMSPlus · CDR Data Pipeline</a></h3>
+      <p>CSV ingestion and validation, Oracle staging and merge processing, with an audit trail.</p>
+      <p><sub>Laravel · PHP · Oracle · Docker</sub></p>
+      <p><a href="https://github.com/AhmedAmineBejaoui/SMSPlus">Read the project overview ↗</a></p>
+    </td>
+  </tr>
+</table>
 
-### Selected repositories
+### Core toolkit
 
-| Project | What it demonstrates | Technologies |
-| --- | --- | --- |
-| **[AI Code Review Platform](https://github.com/AhmedAmineBejaoui/ai-code-review-platform)** | Automated code review workflows, static analysis, secret scanning, asynchronous processing and a web dashboard. | FastAPI, Celery, Next.js, Redis |
-| **[Comyco — Federated Deep Learning](https://github.com/AhmedAmineBejaoui/Comyco)** | Simulation of federated training across different network conditions with centralized comparisons. | Python, PyTorch, scikit-learn |
-| **[Neighborhood Community Hub](https://github.com/AhmedAmineBejaoui/community)** | Community-oriented application with a modular backend, authentication and AI-chat integration. | Next.js, Express, MongoDB, Prisma |
-| **[3D Portfolio](https://github.com/AhmedAmineBejaoui/3D_Portfolio)** | Interactive web portfolio with 3D interfaces and motion. | React, Three.js, React Three Fiber, Vite |
-| **[Telco Churn Prediction](https://github.com/AhmedAmineBejaoui/synent-task9-telcochurn-ahmed)** | Reproducible customer-churn classification, evaluation and Streamlit interface. | Python, scikit-learn, Streamlit |
-| **[Multi-tier Docker Application](https://github.com/AhmedAmineBejaoui/Virtualisation-Multi-Tier)** | Containerized web application with a reverse proxy and a relational database. | Next.js, Docker Compose, Nginx, PostgreSQL |
+<p>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&amp;logo=react&amp;logoColor=61DAFB" alt="React">
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI">
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&amp;logo=nodedotjs&amp;logoColor=white" alt="Node.js">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&amp;logo=docker&amp;logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&amp;logo=pytorch&amp;logoColor=white" alt="PyTorch">
+  <img src="https://img.shields.io/badge/Oracle-F80000?style=flat-square&amp;logo=oracle&amp;logoColor=white" alt="Oracle">
+</p>
 
-> The repositories include practical projects, academic work and experiments. Each project's README describes its scope, setup and current implementation.
+### About
 
-### More projects to explore
+Based in Tunisia. Open to software engineering internships, alternance opportunities and technical collaborations. The featured work includes independent, academic and experimental projects; each repository README documents its scope and setup.
 
-- **[Customer Segmentation](https://github.com/AhmedAmineBejaoui/synent-task6-customersegmentation-ahmedaminebejaoui)** — clustering and exploratory analysis.
-- **[Netflix Exploratory Data Analysis](https://github.com/AhmedAmineBejaoui/synent-task3-netflixeda-ahmedaminbejaoui)** — data cleaning, visualization and insights.
-- **[STB Application](https://github.com/AhmedAmineBejaoui/stb-app)** — Angular frontend and .NET backend project.
-- **[Transport Manager](https://github.com/AhmedAmineBejaoui/TransportManager)** — web application with a companion Android/Capacitor workflow.
-
-### Working together
-
-I am interested in **software engineering internships, work-study/alternance opportunities and technical collaborations** involving full-stack development, AI-enabled applications and secure software delivery.
-
-**Contact:** [Email](mailto:bejaouiahmed053@gmail.com) · [GitHub repositories](https://github.com/AhmedAmineBejaoui?tab=repositories)
-
-<details>
-<summary>GitHub activity</summary>
-
-![GitHub language overview](https://github-readme-stats.vercel.app/api/top-langs/?username=AhmedAmineBejaoui&layout=compact&hide_border=true)
-
-</details>
+**Contact:** [bejaouiahmed053@gmail.com](mailto:bejaouiahmed053@gmail.com)
