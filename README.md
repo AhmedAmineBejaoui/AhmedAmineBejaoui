@@ -1,65 +1,35 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/AhmedAmineBejaoui/AhmedAmineBejaoui/main/assets/profile-banner.svg" alt="Ahmed Amin Bejaoui — software engineering, full-stack development, applied AI and data" width="100%">
+  <img src="https://raw.githubusercontent.com/AhmedAmineBejaoui/AhmedAmineBejaoui/main/assets/profile-banner.svg" alt="Ahmed Amin Bejaoui" width="100%">
 </p>
 
-<h3 align="center">Software Engineering · Full-Stack Development · Applied AI &amp; Data</h3>
+<p align="center"><b>Software engineering · Full-stack · Applied AI & Data</b></p>
 
-<p align="center">
-  I build web applications and data workflows, from APIs and database integrations to interactive interfaces and AI-assisted tools.
-</p>
+<p align="center">[English](README.md) · [Deutsch](README.de.md) · [Français](README.fr.md)</p>
 
-<p align="center">
-  <a href="https://3-d-portfolio-wta6.vercel.app/">Portfolio</a> ·
-  <a href="mailto:bejaouiahmed053@gmail.com">Email</a> ·
-  <a href="https://github.com/AhmedAmineBejaoui?tab=repositories">All repositories</a>
-</p>
-
----
-
-### Featured projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/AhmedAmineBejaoui/ai-code-review-platform">AI Code Review Platform</a></h3>
-      <p>Asynchronous code-review workflow combining secret scanning, static analysis, change classification, and dashboard reporting.</p>
-      <p><sub>Python · FastAPI · Celery · Next.js · Redis</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/AhmedAmineBejaoui/TransportManager">Transport Manager</a></h3>
-      <p>Client, driver, and admin workflows for trip search, reservations, vehicles, and transport operations.</p>
-      <p><sub>TypeScript · React · Express · PostgreSQL · Capacitor</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/AhmedAmineBejaoui/hotel-management-system">Hotel Management System</a></h3>
-      <p>Hotel operations modules for guests, rooms, bookings, payments, staff, and reporting.</p>
-      <p><sub>TypeScript · React · Express · PostgreSQL · Drizzle</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/AhmedAmineBejaoui/airport-management-system">Airport Management System</a></h3>
-      <p>Airport operations modules for flights, gates, passengers, employees, and flight assignments.</p>
-      <p><sub>TypeScript · React · Express · PostgreSQL · Drizzle</sub></p>
-    </td>
-  </tr>
-</table>
-
-### Core toolkit
+I build web applications, AI workflows and data products. Based in Tunisia, open to internships, apprenticeships and technical collaborations.
 
 <p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&amp;logo=react&amp;logoColor=61DAFB" alt="React">
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js">
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI">
-  <img src="https://img.shields.io/badge/Express-000000?style=flat-square&amp;logo=express&amp;logoColor=white" alt="Express">
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/Capacitor-119EFF?style=flat-square&amp;logo=capacitor&amp;logoColor=white" alt="Capacitor">
+  <a href="https://3-d-portfolio-wta6.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-101827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+  <a href="mailto:bejaouiahmed053@gmail.com"><img src="https://img.shields.io/badge/Email-2563EB?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://github.com/AhmedAmineBejaoui?tab=repositories"><img src="https://img.shields.io/badge/Repositories-334155?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"></a>
 </p>
 
-### About
+## Selected projects
 
-Based in Tunisia. Open to software engineering internships, alternance opportunities, and technical collaborations. These are portfolio projects; each repository README documents its scope, setup, and available commands.
+<table>
+<tr><td><a href="https://github.com/AhmedAmineBejaoui/ai-code-review-platform"><b>AI Code Review Platform</b></a></td><td>AI-assisted code review and security scanning</td></tr>
+<tr><td><a href="https://github.com/AhmedAmineBejaoui/3D_Portfolio"><b>3D Portfolio</b></a></td><td>Interactive multilingual 3D portfolio</td></tr>
+<tr><td><a href="https://github.com/AhmedAmineBejaoui/TransportManager"><b>Transport Manager</b></a></td><td>Transport booking and operations</td></tr>
+<tr><td><a href="https://github.com/AhmedAmineBejaoui/hotel-management-system"><b>Hotel Management</b></a></td><td>Hotel bookings and operations</td></tr>
+<tr><td><a href="https://github.com/AhmedAmineBejaoui/voice-virtual-assistant"><b>Voice Virtual Assistant</b></a></td><td>Local multilingual voice assistant</td></tr>
+<tr><td><a href="https://github.com/AhmedAmineBejaoui/amazon-books-analysis"><b>Amazon Books Analysis</b></a></td><td>Reproducible data exploration with Pandas</td></tr>
+</table>
 
-**Contact:** [bejaouiahmed053@gmail.com](mailto:bejaouiahmed053@gmail.com)
+## Engineering toolkit
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
